@@ -1,0 +1,14 @@
+{
+  "name": "cicd-pipeline-demo",
+  "version": "1.0.0",
+  "description": "A Node.js project demonstrating CI/CD pipeline using GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "build": "echo \"Build completed successfully!\""
+  },
+  "keywords": ["cicd", "github-actions", "nodejs"],
+  "author": "",
+  "license": "ISC"
+}
